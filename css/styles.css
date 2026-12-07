@@ -280,10 +280,12 @@ display: flex;
 align-items: center;
 justify-content: space-between;
 gap: 10px;
-padding: 11px 0;
-border-bottom: 1px solid var(--border);
+padding: 11px 12px;
+margin-bottom: 5px;
+border-radius: 13px;
+background: rgba(var(--ov), 0.03);
 }
-.list-item:last-child { border-bottom: none; }
+.list-item:last-child { margin-bottom: 0; }
 .list-item .meta { font-size: 0.76rem; color: var(--text-dim); margin-top: 1px; }
 .empty-state {
 text-align: center;
@@ -889,8 +891,6 @@ h3 { font-size: 1.02rem; letter-spacing: -0.01em; }
 .eyebrow { font-size: 0.64rem; letter-spacing: 0.1em; font-weight: 700; opacity: 0.85; }
 .card-title-row { margin-bottom: 12px; }
 p { line-height: 1.5; }
-.list-item { padding: 13px 0; border-bottom: 1px solid rgba(var(--ov), 0.05); }
-.list-item:last-child { border-bottom: none; }
 .btn-secondary { background: rgba(var(--ov), 0.04); border: 1px solid rgba(var(--ov), 0.09); }
 .action-row button { background: rgba(var(--ov), 0.04); border-color: rgba(var(--ov), 0.08); }
 .icon-btn { color: var(--text-dim); font-size: 1rem; }
