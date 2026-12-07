@@ -1453,9 +1453,11 @@ html.scrolling .bg-glow, html.scrolling .bg-glow *, html.scrolling .bg-glow::bef
 .sl-val.good b { color: var(--green); }
 .sl-hist { display: flex; align-items: flex-end; justify-content: space-between; gap: 6px; height: 96px; margin-top: 14px; }
 .sl-col { flex: 1; display: grid; gap: 3px; justify-items: center; }
-.sl-bar { width: 100%; height: 56px; display: flex; align-items: flex-end; border-radius: 8px; background: rgba(var(--ov), 0.05); overflow: hidden; }
-.sl-bar i { width: 100%; background: rgba(var(--accent-rgb), 0.7); border-radius: 8px 8px 0 0; }
+.sl-bar { width: 100%; height: 56px; display: flex; flex-direction: column-reverse; border-radius: 8px; background: rgba(var(--ov), 0.05); overflow: hidden; }
+.sl-bar i { width: 100%; background: rgba(var(--accent-rgb), 0.7); }
 .sl-bar i.good { background: linear-gradient(180deg, #3cd68f, #1f9f6b); }
+.sl-bar i.nap { background: repeating-linear-gradient(135deg, rgba(255, 194, 71, 0.85), rgba(255, 194, 71, 0.85) 4px, rgba(255, 194, 71, 0.55) 4px, rgba(255, 194, 71, 0.55) 8px); }
+.sl-bar i:last-child { border-radius: 8px 8px 0 0; }
 .sl-h { font-size: 0.72rem; font-weight: 800; }
 .sl-d { font-size: 0.66rem; color: var(--text-dim); }
 .mn-total { text-align: center; font-size: 1.15rem; margin: 6px 0 10px; }
