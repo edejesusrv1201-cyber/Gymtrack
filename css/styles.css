@@ -1150,6 +1150,12 @@ background: radial-gradient(circle, rgba(255, 255, 255, 0.85), rgba(var(--accent
 @keyframes btnshine { 0%, 62% { transform: translateX(-160%) skewX(-18deg); } 100% { transform: translateX(380%) skewX(-18deg); } }
 @keyframes navpop { 0% { transform: scale(0.65) translateY(3px); } 60% { transform: scale(1.18); } 100% { transform: none; } }
 @keyframes cardin { from { opacity: 0; transform: scale(0.97); } to { opacity: 1; transform: none; } }
+@keyframes goalglow {
+0%, 100% { box-shadow: 0 0 0 1.5px rgba(53, 212, 154, .55) inset, 0 0 10px rgba(53, 212, 154, .18); }
+50% { box-shadow: 0 0 0 1.5px rgba(53, 212, 154, .85) inset, 0 0 22px rgba(53, 212, 154, .4); }
+}
+.tile.goal-hit { box-shadow: 0 0 0 1.5px rgba(53, 212, 154, .55) inset, 0 0 16px rgba(53, 212, 154, .28); }
+:root[data-ui="on"] .tile.goal-hit { animation: goalglow 2.4s ease-in-out infinite; }
 :root[data-ui="on"] .view { animation: none; }
 :root[data-ui="on"] #viewRoot.anim-in .view > * { animation: rise .55s cubic-bezier(.2, .85, .25, 1) both; }
 :root[data-ui="on"] #viewRoot.anim-in .view > *:nth-child(2) { animation-delay: .05s; }
@@ -2082,6 +2088,7 @@ flex: none;
 vertical-align: middle;
 }
 h3 .icon-badge, .card-title-row .icon-badge { width: 30px; height: 30px; border-radius: 9px; font-size: 0.95rem; margin-right: 8px; vertical-align: -8px; }
+.icon-badge.lg { width: 56px; height: 56px; border-radius: 17px; font-size: 1.7rem; }
 .menu-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
 .menu-grid .menu-tile { display: flex; align-items: center; gap: 10px; text-align: left; padding: 12px; border-radius: 14px; background: rgba(var(--ov), 0.05); border: 1px solid var(--border-strong); min-width: 0; }
 .menu-grid .menu-tile.wide { grid-column: 1 / -1; }
