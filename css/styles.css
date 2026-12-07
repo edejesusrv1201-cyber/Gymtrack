@@ -438,6 +438,11 @@ cursor: pointer;
 .cal-legend { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
 .cal-legend-item { display: flex; align-items: center; gap: 5px; font-size: 0.74rem; color: var(--text-dim); }
 .cal-legend-item .dot { width: 9px; height: 9px; border-radius: 50%; }
+.cal-day.phase-menstrual { background: rgba(255, 93, 115, 0.3); }
+.cal-day.phase-folicular { background: rgba(53, 212, 154, 0.22); }
+.cal-day.phase-fertil { background: rgba(255, 194, 71, 0.26); }
+.cal-day.phase-ovulacion { background: rgba(255, 106, 61, 0.34); border-color: rgba(255, 106, 61, 0.5); }
+.cal-day.phase-lutea { background: rgba(176, 139, 255, 0.24); }
 .hero {
 position: relative;
 overflow: hidden;
@@ -587,6 +592,11 @@ font-size: 0.78rem; font-weight: 600; color: var(--accent-light);
 }
 .action-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-bottom: 10px; }
 .action-row button { padding: 12px 2px; font-size: 0.76rem; font-weight: 700; border-radius: 14px; background: rgba(255,255,255,0.045); border: 1px solid var(--border-strong); }
+.action-row button.ar-tile { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 11px 2px 9px; }
+.action-row .ar-ico { font-size: 1.2rem; line-height: 1; }
+.action-row .ar-t { font-size: 0.7rem; }
+.guide-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.guide-chips .rt-chip { padding: 4px 10px; font-size: 0.74rem; }
 .meal-group { margin-bottom: 14px; }
 .meal-group h4 { display: flex; justify-content: space-between; font-size: 0.92rem; }
 .macro-bar { height: 8px; border-radius: 6px; background: var(--bg-elev-3); overflow: hidden; margin: 5px 0 2px; }
@@ -1640,6 +1650,9 @@ background-image: linear-gradient(rgba(var(--ov), 0.04), rgba(var(--ov), 0.04));
 .set-line .set-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 3px; }
 .set-line .icon-btn { flex: none; padding: 6px 8px; }
 .guide-rec { color: var(--text); font-weight: 700; margin-top: 2px; }
+.set-groups .set-line { background: rgba(var(--ov), 0.035); border-radius: 12px; padding: 9px 10px; margin-bottom: 6px; border-bottom: none; }
+.set-groups .set-group:last-child .set-line:last-child { margin-bottom: 0; }
+.set-groups .set-line.drop-line { background: rgba(163, 132, 255, 0.08); }
 .adv-fold { margin: 10px 0 0; }
 .adv-fold > .fold-sum { padding: 10px 14px; border-radius: 14px; font-size: 0.86rem; background: rgba(var(--ov), 0.04); }
 .adv-body { padding: 12px 2px 2px; }
