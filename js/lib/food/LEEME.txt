@@ -1,0 +1,2 @@
+Modelo: efficientnet_b0_food101.onnx — LeooNic/food-101-classifier (Hugging Face Space), licencia MIT, EfficientNet-B0 ajustado a Food-101 (~84 %). Entrada 224x224 normalizada con media/desv. de ImageNet; el orden de clases es el de food-101/meta/classes.txt.
+Motor: onnxruntime-web 1.17.3 (ort.wasm.min.js y ort-wasm-simd.wasm), licencia MIT, de https://www.npmjs.com/package/onnxruntime-web

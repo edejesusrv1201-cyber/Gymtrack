@@ -2303,3 +2303,4 @@ border: 1px solid transparent;
 .min-row input { flex: 1; min-width: 0; text-align: center; font-weight: 800; font-size: 1.05rem; }
 .step-btn { flex: none; min-width: 42px; padding: 9px 4px; border-radius: 10px; font-size: 0.8rem; font-weight: 800; background: rgba(var(--ov), 0.07); color: var(--text); border: 1px solid var(--border-strong); }
 .step-btn:active { transform: scale(.94); }
+.fv-warn { margin: 6px 0 10px; padding: 8px 10px; border-radius: 10px; background: rgba(255, 194, 71, 0.12); border: 1px solid rgba(255, 194, 71, 0.3); }
