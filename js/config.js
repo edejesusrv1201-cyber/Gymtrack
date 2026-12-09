@@ -1,2 +1,2 @@
 /*! MyGymTrack © 2026. Todos los derechos reservados. Prohibida su copia o redistribución. */
-window.GT_CONFIG={hosts:["edejesusrv1201-cyber.github.io"],homeUrl:"https://edejesusrv1201-cyber.github.io/Gymtrack/",supabaseUrl:"https://hbcruzvypyzuqyabjskx.supabase.co",friends:!0,cloud:!0,supabaseKey:"sb_publishable_UxH6DEYxMsSTdCOEcORyzg_LoXGDbrP"};
+window.GT_CONFIG={hosts:["edejesusrv1201-cyber.github.io"],homeUrl:"https://edejesusrv1201-cyber.github.io/Gymtrack/",supabaseUrl:"https://hbcruzvypyzuqyabjskx.supabase.co",friends:!0,aiFood:!0,cloud:!0,supabaseKey:"sb_publishable_UxH6DEYxMsSTdCOEcORyzg_LoXGDbrP"};

@@ -2284,3 +2284,13 @@ border: 1px solid transparent;
 .b3d-canvas:active { cursor: grabbing; }
 .b3d-views { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
 .b3d-views .btn-small.on { background: var(--accent-soft); border-color: rgba(var(--accent-rgb), 0.6); }
+.ai-btn { margin-bottom: 8px; }
+.ai-list { display: flex; flex-direction: column; gap: 8px; margin: 8px 0; }
+.ai-row { background: var(--bg-elev, rgba(255,255,255,.05)); border: 1px solid var(--border, rgba(255,255,255,.1)); border-radius: 12px; padding: 8px 10px; }
+.ai-row.off { opacity: .45; }
+.ai-top { display: flex; align-items: center; gap: 8px; }
+.ai-top input[type=text] { flex: 1; min-width: 0; }
+.ai-g { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
+.ai-g input { width: 64px; text-align: right; }
+.ai-x { background: none; border: 0; color: var(--text-dim, #999); font-size: 18px; padding: 4px 8px; cursor: pointer; }
+.ai-total { padding: 8px 2px; font-size: 15px; }
