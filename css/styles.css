@@ -2294,3 +2294,12 @@ border: 1px solid transparent;
 .ai-g input { width: 64px; text-align: right; }
 .ai-x { background: none; border: 0; color: var(--text-dim, #999); font-size: 18px; padding: 4px 8px; cursor: pointer; }
 .ai-total { padding: 8px 2px; font-size: 15px; }
+.cal-day { min-height: 54px; aspect-ratio: auto; justify-content: flex-start; padding: 4px 0 3px; }
+.cal-day .cd-lb { font-size: 0.54rem; max-width: 96%; text-overflow: ellipsis; }
+.cal-day .cd-ic { font-size: 0.74rem; line-height: 1; letter-spacing: -1px; white-space: nowrap; max-width: 100%; overflow: hidden; }
+.cal-day.has-sport { box-shadow: inset 0 -3px 0 rgba(255, 163, 61, 0.7); }
+.cal-did { margin: 4px 0 10px; padding: 8px 10px; border-radius: 12px; background: rgba(var(--ov), 0.05); display: grid; gap: 3px; }
+.min-row { display: flex; gap: 6px; align-items: center; }
+.min-row input { flex: 1; min-width: 0; text-align: center; font-weight: 800; font-size: 1.05rem; }
+.step-btn { flex: none; min-width: 42px; padding: 9px 4px; border-radius: 10px; font-size: 0.8rem; font-weight: 800; background: rgba(var(--ov), 0.07); color: var(--text); border: 1px solid var(--border-strong); }
+.step-btn:active { transform: scale(.94); }
