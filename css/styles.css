@@ -2262,3 +2262,20 @@ border: 1px solid transparent;
 .rd-sum .rd-e { font-size: 1.9rem; }
 .rd-sum-t b { font-size: 0.95rem; }
 .cy-day .rt-chips { margin: 0 0 4px; }
+.bodymap .bm-sh { fill: url(#bmShade); fill-opacity: 1; stroke: none; pointer-events: none; }
+.bodymap .bm-det { fill: none; stroke: rgba(0, 0, 0, 0.32); stroke-width: 0.65; stroke-linecap: round; pointer-events: none; }
+:root[data-scheme="light"] .bodymap .bm-det { stroke: rgba(0, 0, 0, 0.26); }
+.sens-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.sens-chip { display: grid; justify-items: center; gap: 2px; padding: 8px 2px; border-radius: 14px; background: rgba(var(--ov), 0.06); border: 1px solid var(--border-strong); min-width: 0; }
+.sens-chip .se { font-size: 1.3rem; line-height: 1.1; }
+.sens-chip .sl { font-size: 0.6rem; font-weight: 800; color: var(--text-dim); text-align: center; line-height: 1.1; }
+.sens-chip.on, .sens-chip.pick { background: var(--accent-soft); border-color: rgba(var(--accent-rgb), 0.6); }
+.sens-lvl { margin-top: 8px; }
+.seg-inline { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.seg-inline button { padding: 9px 4px; font-size: 0.82rem; }
+.oa-row { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; padding: 9px 12px; margin-bottom: 6px; border-radius: 14px; background: rgba(var(--ov), 0.05); border: 1px solid var(--border); }
+.oa-i { font-size: 1.4rem; }
+.oa-t { display: grid; gap: 1px; min-width: 0; }
+.oa-t b { font-size: 0.86rem; }
+.oa-t small { color: var(--text-dim); font-size: 0.72rem; }
+.rd-warn { margin-bottom: 8px; padding: 8px 10px; border-radius: 12px; background: rgba(255, 159, 67, 0.14); border: 1px solid rgba(255, 159, 67, 0.4); display: grid; gap: 3px; }
