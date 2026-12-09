@@ -2211,3 +2211,54 @@ border: 1px solid transparent;
 .gd-mus i { flex: none; width: 10px; height: 10px; border-radius: 50%; background: #ff2e55; }
 .gd-mus i.hl2 { background: #ffa63d; }
 .gd-player { margin-bottom: 4px; }
+.gd-svg .am-track { stroke-dasharray: 3 3.5; }
+.gd-svg .am-track.con { stroke: #35d49a; stroke-width: 2.2; }
+.gd-svg .am-arrow.con { fill: #35d49a; }
+.gd-svg .am-track.ecc { stroke: #5b8cff; stroke-width: 1.8; }
+.gd-svg .am-arrow.ecc { fill: #5b8cff; }
+.gd-svg .am-hl { filter: drop-shadow(0 0 1.6px rgba(255, 46, 85, 0.85)); }
+.gd-say.con { color: #35d49a; }
+.gd-say.ecc { color: #7fa4ff; }
+.gd-say.hold { color: var(--text-dim); }
+:root { --pink: #ff6fa8; }
+:root[data-scheme="light"] { --pink: #d63a82; }
+.cal-day.phase-premenstrual { background: rgba(139, 123, 255, 0.3); }
+.cal-day.pred { border: 1px dashed rgba(var(--ov), 0.38); opacity: 0.85; }
+.cal-day.logged { box-shadow: inset 0 0 0 2px rgba(255, 93, 115, 0.85); }
+.cal-day .cd-ov { position: absolute; bottom: 1px; left: 50%; transform: translateX(-50%); font-size: 0.55rem; line-height: 1; color: #ff6a3d; }
+.cal-day .cd-note { position: absolute; top: 0; right: 4px; font-size: 0.9rem; line-height: 1; color: var(--accent-light); }
+.cycle-tile .icon-badge { flex: none; }
+.cy-intro { text-align: center; }
+.cy-intro-ico { font-size: 2.4rem; margin-bottom: 4px; }
+.cy-hero { background: linear-gradient(160deg, rgba(var(--ov), 0.05), rgba(var(--ov), 0.02)); border: 1px solid color-mix(in srgb, var(--cyc, #ff6fa8) 40%, transparent); }
+.cy-hero-row { display: flex; align-items: center; gap: 12px; }
+.cy-dial-host { flex: none; width: 46%; max-width: 190px; }
+.cy-dial { width: 100%; height: auto; display: block; }
+.cy-d-lbl { font-size: 9px; font-weight: 800; letter-spacing: 0.14em; fill: var(--text-dim); }
+.cy-d-num { font-size: 44px; font-weight: 900; fill: var(--text); }
+.cy-d-sub { font-size: 11px; fill: var(--text-dim); }
+.cy-side { flex: 1; min-width: 0; display: grid; gap: 6px; }
+.cy-phase { font-size: 1.12rem; font-weight: 900; color: var(--cyc); }
+.cy-line { font-size: 0.8rem; line-height: 1.3; color: var(--text-dim); }
+.cy-line b { color: var(--text); }
+.cy-adv-row { display: flex; gap: 10px; align-items: flex-start; padding: 10px 0 2px; }
+.cy-adv-ico { flex: none; width: 34px; height: 34px; display: grid; place-items: center; border-radius: 12px; background: var(--accent-soft); font-size: 1.1rem; }
+.cy-adv-row b { font-size: 0.86rem; }
+.cy-bars { display: flex; align-items: flex-end; gap: 8px; height: 110px; margin: 6px 0 10px; }
+.cy-bar { flex: 1; min-width: 0; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 2px; font-size: 0.74rem; font-weight: 800; }
+.cy-bar i { display: block; width: 100%; max-width: 44px; border-radius: 8px 8px 3px 3px; background: linear-gradient(180deg, var(--accent-light), var(--accent)); min-height: 8px; }
+.cy-bar small { font-size: 0.58rem; font-weight: 600; color: var(--text-dim); white-space: nowrap; }
+.cy-train { display: flex; justify-content: space-between; gap: 8px; font-size: 0.82rem; padding: 4px 0; }
+.rd-card { border: 1px solid rgba(var(--accent-rgb), 0.35); }
+.rd-cycle { margin-bottom: 8px; padding: 7px 10px; border-radius: 12px; background: color-mix(in srgb, var(--cyc) 16%, transparent); border: 1px solid color-mix(in srgb, var(--cyc) 40%, transparent); font-size: 0.82rem; }
+.rd-q { margin: 0 0 4px; font-size: 1rem; }
+.rd-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+.rd-chip { display: grid; justify-items: center; gap: 2px; padding: 9px 2px; border-radius: 14px; background: rgba(var(--ov), 0.06); border: 1px solid var(--border-strong); min-width: 0; }
+.rd-chip .rd-e { font-size: 1.4rem; line-height: 1.1; }
+.rd-chip .rd-l { font-size: 0.62rem; font-weight: 800; color: var(--text-dim); }
+.rd-chip:active { background: var(--accent-soft); }
+.rd-skip, .rd-change { display: block; margin: 8px 0 0 auto; }
+.rd-sum { display: flex; gap: 10px; align-items: center; }
+.rd-sum .rd-e { font-size: 1.9rem; }
+.rd-sum-t b { font-size: 0.95rem; }
+.cy-day .rt-chips { margin: 0 0 4px; }
