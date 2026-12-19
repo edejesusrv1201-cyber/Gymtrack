@@ -1,0 +1,138 @@
+/*! MyGymTrack © 2026. Todos los derechos reservados. Prohibida su copia o redistribución. */
+:root {
+--ease-out: cubic-bezier(.22, .8, .28, 1);
+--r-hero: 26px;
+--r-card: 20px;
+--r-row: 13px;
+--edge: linear-gradient(155deg, rgba(var(--ov), 0.20), rgba(var(--ov), 0.03) 34%, rgba(var(--ov), 0.015) 70%, rgba(var(--ov), 0.09));
+--surface: rgba(var(--sf2), 0.94);
+--surface-hi: rgba(var(--sf7), 0.62);
+}
+.eyebrow, .week-day .wd, .nm-label, .tile .tile-lbl, .sm-head {
+text-transform: none;
+letter-spacing: 0;
+font-weight: 650;
+font-size: 0.78rem;
+opacity: 1;
+color: var(--text-dim);
+}
+.hero .eyebrow { font-size: 0.82rem; }
+.week-day .wd { font-size: 0.7rem; }
+h3 { font-weight: 800; letter-spacing: -0.02em; }
+body { font-variant-numeric: tabular-nums; }
+.card, .tile, .kpi, .week-day, .stat-box, .banner, .player-card, .fold {
+backdrop-filter: none;
+-webkit-backdrop-filter: none;
+}
+.view > .card,
+.view > .hero,
+.view > .fold,
+.view > .player-card,
+.tiles > .tile,
+.kpi-grid > .kpi { position: relative; }
+.view > .card {
+background: var(--surface);
+border: 1px solid rgba(var(--ov), 0.06);
+border-radius: var(--r-card);
+box-shadow: 0 1px 0 rgba(var(--ov), 0.05) inset, 0 14px 28px -16px rgba(0, 0, 0, 0.7);
+}
+.view > .card::after,
+.view > .hero::after,
+.tiles > .tile::after,
+.kpi-grid > .kpi::after {
+content: "";
+position: absolute;
+inset: 0;
+border-radius: inherit;
+padding: 1px;
+background: var(--edge);
+-webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+-webkit-mask-composite: xor;
+mask-composite: exclude;
+pointer-events: none;
+}
+.tiles > .tile, .kpi-grid > .kpi {
+background: var(--surface);
+border: 1px solid transparent;
+border-radius: 16px;
+}
+.view > .hero {
+border: 1px solid transparent;
+border-radius: var(--r-hero);
+padding: 22px;
+box-shadow: 0 2px 0 rgba(var(--ov), 0.05) inset, 0 26px 50px -24px rgba(var(--accent-rgb), 0.6);
+}
+.hero-title { font-size: 2rem; line-height: 1.02; letter-spacing: -0.04em; font-weight: 850; text-wrap: balance; }
+.hero-sub { font-size: 0.9rem; margin-top: 2px; }
+.hero .ring svg { filter: drop-shadow(0 0 10px rgba(var(--accent-rgb), 0.4)); }
+.ring-label span { font-size: 1.3rem; font-weight: 850; letter-spacing: -0.03em; }
+.tile .tile-val { font-size: 1.7rem; font-weight: 850; letter-spacing: -0.035em; line-height: 1.05; }
+.tile .tile-sub { font-size: 0.74rem; }
+.kpi .kpi-val { font-size: 2.1rem; font-weight: 850; letter-spacing: -0.04em; }
+.nut-rem-val { font-size: 2.5rem; font-weight: 850; letter-spacing: -0.045em; }
+.hbar .hb-label { font-weight: 650; }
+.hbar .hb-track { height: 8px; }
+.btn-primary {
+border-radius: 15px;
+min-height: 52px;
+font-weight: 850;
+letter-spacing: -0.005em;
+box-shadow: 0 10px 22px -10px rgba(var(--accent-rgb), 0.75), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+.btn-secondary, .action-row button, .quick-row button {
+background: var(--surface-hi);
+border: 1px solid rgba(var(--ov), 0.09);
+border-radius: var(--r-row);
+font-weight: 700;
+}
+.chip-btn, .rt-chip, .pill { border-radius: 999px; }
+.seg { border-radius: 16px; }
+.seg-btn { border-radius: 12px; font-weight: 700; }
+.seg-btn.active { box-shadow: 0 6px 14px -8px rgba(var(--accent-rgb), 0.9); }
+.hero .btn-primary { position: relative; overflow: hidden; isolation: isolate; }
+:root[data-perf="high"] .hero .btn-primary::before {
+content: "";
+position: absolute;
+top: 0; bottom: 0; left: 0;
+width: 40%;
+background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.38), transparent);
+transform: translateX(-130%) skewX(-18deg);
+animation: pm-sheen 7s var(--ease-out) 1.6s infinite;
+pointer-events: none;
+}
+@keyframes pm-sheen { 0% { transform: translateX(-130%) skewX(-18deg); } 20%, 100% { transform: translateX(380%) skewX(-18deg); } }
+.btn-primary, .btn-secondary, .chip-btn, .rt-chip, .quick-row button, .action-row button,
+.tiles > .tile, .ex-row, .week-day, .am-item, .seg-btn {
+transition: transform .16s var(--ease-out), box-shadow .2s ease, background-color .2s ease, filter .16s ease, color .2s ease;
+}
+.btn-primary:active, .btn-secondary:active, .chip-btn:active, .rt-chip:active, .quick-row button:active, .action-row button:active,
+.tiles > .tile:active, .week-day:active, .am-item:active { transform: scale(0.965); }
+.ex-row:active { transform: scale(0.985); }
+.btn-primary:active { filter: brightness(1.08); }
+.ex-row, .ex-pending { border-radius: var(--r-row); background: var(--surface-hi); border: 1px solid rgba(var(--ov), 0.05); }
+.ex-name { font-weight: 750; letter-spacing: -0.01em; }
+.dots span.on { box-shadow: 0 0 8px rgba(var(--accent-rgb), 0.6); }
+.en-bar i { box-shadow: 0 0 12px rgba(var(--accent-rgb), 0.5); }
+input, select, textarea { border-radius: var(--r-row); }
+input:focus, select:focus, textarea:focus { box-shadow: 0 0 0 3px rgba(var(--accent-rgb), 0.28); }
+.modal-sheet { border-radius: 28px 28px 0 0; box-shadow: 0 -18px 50px -10px rgba(0, 0, 0, 0.6); }
+.modal-title h3 { font-size: 1.15rem; font-weight: 850; letter-spacing: -0.025em; }
+.bottom-nav { box-shadow: 0 16px 36px -12px rgba(0, 0, 0, 0.7), inset 0 1px 0 rgba(var(--ov), 0.1); }
+.nav-btn svg { transition: transform .28s var(--ease-out), filter .28s ease; }
+.nav-btn.active svg { transform: translateY(-2px) scale(1.12); filter: drop-shadow(0 3px 8px rgba(var(--accent-rgb), 0.7)); }
+.nav-btn .lbl { font-weight: 650; letter-spacing: 0; }
+.nav-btn.active .lbl { font-weight: 800; }
+.view { animation: fadein .2s ease; }
+@media (prefers-reduced-motion: reduce) {
+.hero .btn-primary::before { display: none; }
+.btn-primary, .btn-secondary, .chip-btn, .rt-chip, .nav-btn svg, .tiles > .tile, .ex-row, .seg-btn { transition: none; }
+}
+.stat-box .lbl, .field label, .ring-label small, .rt-group, .rt-edit label span, .uni-pill, .lv-stat .l, .rm-r,
+.rpe-label, .plate-cap, .prc-r, .lb-ex-trigger .lb-ex-label, .adv-label, .wk-h, .wk-day, .micro-chip span,
+.rt-sets > span, .tut-step, .tv-label, .wp-manual, .sf-label {
+text-transform: none;
+letter-spacing: 0;
+font-weight: 650;
+}
+.field label, .rt-group, .adv-label, .wp-manual { font-size: 0.8rem; }
+.stat-box .lbl, .lv-stat .l, .wk-h, .wk-day, .tv-label, .micro-chip span, .rt-edit label span, .rt-sets > span { font-size: 0.72rem; }

@@ -1153,7 +1153,7 @@ background: radial-gradient(circle, rgba(255, 255, 255, 0.85), rgba(var(--accent
 @keyframes fadeback { from { opacity: 0; } to { opacity: 1; } }
 @keyframes fadeaway { to { opacity: 0; } }
 @keyframes growx { from { transform: scaleX(0); } to { transform: scaleX(1); } }
-@keyframes ringdraw { from { stroke-dashoffset: 1000; } }
+@keyframes ringdraw { from { stroke-dashoffset: var(--ring-c, 1000); } }
 @keyframes btnshine { 0%, 62% { transform: translateX(-160%) skewX(-18deg); } 100% { transform: translateX(380%) skewX(-18deg); } }
 @keyframes navpop { 0% { transform: scale(0.65) translateY(3px); } 60% { transform: scale(1.18); } 100% { transform: none; } }
 @keyframes cardin { from { opacity: 0; transform: scale(0.97); } to { opacity: 1; transform: none; } }
