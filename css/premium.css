@@ -173,3 +173,9 @@ color: var(--text); font: inherit; font-size: 0.78rem; font-weight: 800; line-he
 .tile:focus-visible { outline: 2px solid var(--accent-light); outline-offset: 2px; }
 .more-toggle { margin: 4px 0 14px; }
 .stats-more > .card { margin-bottom: 12px; }
+:root[data-scheme="light"] .more-row.due .more-row-sub { color: #b25e00; }
+.rd-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+.rd-head .rd-q { margin: 0; font-size: 0.98rem; }
+.rd-head .rd-skip { margin: 0; flex: none; }
+.rd-chip { padding: 7px 2px; border-radius: 12px; }
+.rd-chip .rd-e { font-size: 1.25rem; }
